@@ -455,6 +455,9 @@ figcaption {
    ========================================================================== */
 .download-container {
   margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
 .btn-download {
@@ -471,11 +474,20 @@ figcaption {
   transition: all 0.3s ease;
 }
 
+.btn-download.btn-primary {
+  background-color: var(--bleu-vif);
+  border-color: var(--bleu);
+}
+
 .btn-download:hover {
   background-color: var(--bleu-vif);
   border-color: var(--bleu);
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.btn-download.btn-primary:hover {
+  background-color: var(--bleu);
 }
 
 /* ==========================================================================
@@ -533,6 +545,38 @@ figcaption {
 
 .contact-card:hover .contact-icon {
   color: var(--bleu-clair);
+}
+
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+}
+
+.btn-mini {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--texte);
+  background-color: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-mini-primary {
+  background-color: var(--bleu-vif);
+  border-color: var(--bleu);
+}
+
+.btn-mini:hover {
+  background-color: var(--bleu);
+  border-color: var(--bleu-clair);
 }
 
 /* ==========================================================================
