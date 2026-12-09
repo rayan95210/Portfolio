@@ -336,7 +336,91 @@ figcaption {
 }
 
 /* ==========================================================================
-   5. Grille des réalisations (Miniatures)
+   5. Compétences
+   ========================================================================== */
+.competences-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.competence-carte {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-top: 3px solid var(--bleu);
+  border-radius: 8px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.competence-carte:hover {
+  border-color: var(--bleu);
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.35);
+}
+
+.competence-entete {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.competence-icone {
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 8px;
+  background: rgba(46, 125, 255, 0.14);
+  color: var(--bleu-clair);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.competence-entete h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--texte);
+}
+
+.competence-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+}
+
+.competence-tags {
+  list-style: none;
+  padding: 0;
+  margin: auto 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  background: var(--carte-sombre);
+  border: 1px solid var(--bordure);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--texte);
+}
+
+.tag i {
+  color: var(--bleu-clair);
+}
+
+/* ==========================================================================
+   6. Grille des réalisations (Miniatures)
    ========================================================================== */
 .grille {
   display: grid;
@@ -393,7 +477,7 @@ figcaption {
 }
 
 /* ==========================================================================
-   6. Veille technologique (Fiches dépliantes)
+   7. Veille technologique (Fiches dépliantes)
    ========================================================================== */
 .fiche {
   background: var(--carte);
@@ -451,7 +535,7 @@ figcaption {
 }
 
 /* ==========================================================================
-   7. Tableau de synthèse
+   8. Tableau de synthèse
    ========================================================================== */
 .download-container {
   margin-top: 1.25rem;
@@ -491,7 +575,7 @@ figcaption {
 }
 
 /* ==========================================================================
-   8. Section Contact
+   9. Section Contact
    ========================================================================== */
 .contact-intro {
   color: var(--texte-secondaire);
@@ -580,7 +664,7 @@ figcaption {
 }
 
 /* ==========================================================================
-   9. Pied de page
+   10. Pied de page
    ========================================================================== */
 .site-footer {
   margin-top: 3rem;
@@ -597,7 +681,7 @@ figcaption {
 }
 
 /* ==========================================================================
-   10. Responsive
+   11. Responsive
    ========================================================================== */
 @media (max-width: 680px) {
   .header-contenu {
