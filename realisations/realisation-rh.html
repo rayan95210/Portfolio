@@ -49,11 +49,15 @@
       <h2>Preuves</h2>
       <div class="preuves-galerie">
         <figure>
-          <img src="../image/application.png" alt="Écran de la maquette de l'application RH sous Power Apps">
+          <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Écran de la maquette de l'application RH sous Power Apps">
+            <img src="../image/application.png" alt="Écran de la maquette de l'application RH sous Power Apps">
+          </button>
           <figcaption>Écran de la maquette.</figcaption>
         </figure>
         <figure>
-          <img src="../image/Rapport.png" alt="Rapport de stage">
+          <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Rapport de stage">
+            <img src="../image/Rapport.png" alt="Rapport de stage">
+          </button>
         </figure>
       </div>
     </article>
@@ -61,8 +65,17 @@
     <p class="retour-lien"><a href="../index.html#realisations">← Retour aux réalisations</a></p>
   </main>
 
+  <dialog id="lightbox" class="lightbox" aria-label="Aperçu agrandi de l'image">
+    <div class="lightbox-contenu">
+      <button type="button" id="lightbox-close" class="lightbox-fermer" aria-label="Fermer l'aperçu">&times;</button>
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-legende"></p>
+    </div>
+  </dialog>
+
   <footer class="site-footer">
     <p>BTS SIO SLAM, session 2027</p>
   </footer>
+  <script src="../js/lightbox.js"></script>
 </body>
 </html>

@@ -60,22 +60,32 @@
       <p>Les dates d'arrivée et de départ ont été ajoutées à EMPLOYE après l'étape « Dates ».</p>
 
       <figure>
-        <img src="../image/mcd-dates.png" alt="MCD">
+        <button type="button" class="preuve-btn" aria-label="Agrandir l'image : MCD">
+          <img src="../image/mcd-dates.png" alt="MCD">
+        </button>
       </figure>
 
       <h2>Captures de l'application</h2>
       <div class="preuves-galerie">
         <figure>
-          <img src="../image/Menu principal.PNG" alt="Menu principal">
+          <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Menu principal">
+            <img src="../image/Menu principal.PNG" alt="Menu principal">
+          </button>
         </figure>
         <figure>
-          <img src="../image/Menu gerer les ligues.PNG" alt="Menu ligue">
+          <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Menu ligue">
+            <img src="../image/Menu gerer les ligues.PNG" alt="Menu ligue">
+          </button>
         </figure>
         <figure>
-          <img src="../image/Changer admin.PNG" alt="Menu employé">
+          <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Menu employé">
+            <img src="../image/Changer admin.PNG" alt="Menu employé">
+          </button>
         </figure>
         <figure>
-          <img src="../image/mermaid-diagram-2026-11-21-173032.png" alt="Diagramme Mermaid">
+          <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Diagramme Mermaid">
+            <img src="../image/mermaid-diagram-2026-11-21-173032.png" alt="Diagramme Mermaid">
+          </button>
         </figure>
       </div>
 
@@ -90,8 +100,17 @@
     <p class="retour-lien"><a href="../index.html#realisations">← Retour aux réalisations</a></p>
   </main>
 
+  <dialog id="lightbox" class="lightbox" aria-label="Aperçu agrandi de l'image">
+    <div class="lightbox-contenu">
+      <button type="button" id="lightbox-close" class="lightbox-fermer" aria-label="Fermer l'aperçu">&times;</button>
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-legende"></p>
+    </div>
+  </dialog>
+
   <footer class="site-footer">
     <p>BTS SIO SLAM, session 2027</p>
   </footer>
+  <script src="../js/lightbox.js"></script>
 </body>
 </html>
