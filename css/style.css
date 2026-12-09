@@ -1,0 +1,479 @@
+/* ==========================================================================
+   1. Variables & Réinitialisation
+   ========================================================================== */
+:root {
+  --fond: #0b0f1a;
+  --texte: #ffffff;
+  --texte-secondaire: #94a3b8;
+  --bleu: #2e7dff;
+  --bleu-vif: #2563eb;
+  --bleu-clair: #60a5fa;
+  --carte: #151b2b;
+  --carte-sombre: #111827;
+  --bordure: #2a3550;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+h2 {
+  color: var(--bleu);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--bleu-clair);
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--bleu);
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+code {
+  background: rgba(46, 125, 255, 0.14);
+  border: 1px solid var(--bordure);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.9em;
+}
+
+/* ==========================================================================
+   2. En-tête & Navigation
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(11, 15, 26, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.header-contenu {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  color: var(--bleu);
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  color: var(--texte);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--bleu);
+}
+
+/* ==========================================================================
+   3. Mise en page principale & Sections
+   ========================================================================== */
+main,
+.site-footer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+.section {
+  margin: 3rem 0;
+}
+
+.section-intro {
+  color: var(--texte-secondaire);
+  margin-top: -0.25rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Section Accueil (Hero) */
+.hero {
+  padding: 3rem 0 2rem;
+  border-bottom: 1px solid var(--bordure);
+}
+
+.hero-texte h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0 0 0.5rem;
+}
+
+.hero-texte p {
+  font-size: 1.125rem;
+  color: var(--texte-secondaire);
+  margin: 0;
+}
+
+.nom-bleu {
+  color: var(--bleu);
+}
+
+/* ==========================================================================
+   4. Cartes générales & Pages de réalisations
+   ========================================================================== */
+.carte {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-left: 4px solid var(--bleu);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.carte h1 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+
+.carte h2 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.carte h3 {
+  margin-top: 0;
+}
+
+.carte p:last-child,
+.carte ul:last-child {
+  margin-bottom: 0;
+}
+
+.periode {
+  color: var(--texte-secondaire);
+  font-size: 0.95rem;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.retour-lien {
+  margin: 1rem 0;
+}
+
+.retour-lien a {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--bleu-clair);
+}
+
+.retour-lien a:hover {
+  color: var(--bleu);
+  text-decoration: underline;
+}
+
+.preuves-galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+figure {
+  margin: 1rem 0;
+  background: var(--carte-sombre);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+}
+
+/* ==========================================================================
+   5. Grille des réalisations (Miniatures)
+   ========================================================================== */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.miniature {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out, border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.miniature a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.miniature img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.miniature-contenu {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.miniature h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.miniature p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+}
+
+.miniature:hover,
+.miniature:focus-within {
+  border-color: var(--bleu);
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.5);
+}
+
+/* ==========================================================================
+   6. Veille technologique (Fiches dépliantes)
+   ========================================================================== */
+.fiche {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 0 1.25rem;
+  margin-bottom: 0.75rem;
+  transition: border-color 0.2s ease;
+}
+
+.fiche summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 1rem 0;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.fiche summary::-webkit-details-marker {
+  display: none;
+}
+
+.fiche summary::after {
+  content: "+";
+  color: var(--bleu);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.fiche[open] summary::after {
+  content: "–";
+}
+
+.fiche[open] {
+  border-color: var(--bleu);
+}
+
+.fiche-contenu {
+  padding-bottom: 1.25rem;
+  border-top: 1px solid var(--bordure);
+}
+
+.fiche-contenu h3 {
+  color: var(--bleu-clair);
+  font-size: 1.05rem;
+  margin-top: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.fiche-contenu ul {
+  padding-left: 1.25rem;
+}
+
+/* ==========================================================================
+   7. Tableau de synthèse
+   ========================================================================== */
+.download-container {
+  margin-top: 1.25rem;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.9rem 1.5rem;
+  background-color: var(--carte);
+  color: var(--texte);
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-download:hover {
+  background-color: var(--bleu-vif);
+  border-color: var(--bleu);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* ==========================================================================
+   8. Section Contact
+   ========================================================================== */
+.contact-intro {
+  color: var(--texte-secondaire);
+  margin-bottom: 1.5rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--carte-sombre);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  padding: 1.1rem 1.25rem;
+  text-decoration: none;
+  color: var(--texte);
+  transition: all 0.3s ease-in-out;
+}
+
+.contact-icon {
+  font-size: 1.8rem;
+  color: var(--bleu-vif);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-info h3 {
+  font-size: 1rem;
+  margin: 0 0 0.25rem 0;
+  color: var(--texte);
+}
+
+.contact-info p {
+  font-size: 0.85rem;
+  margin: 0;
+  color: var(--texte-secondaire);
+}
+
+.contact-card:hover {
+  border-color: var(--bleu);
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.6);
+}
+
+.contact-card:hover .contact-icon {
+  color: var(--bleu-clair);
+}
+
+/* ==========================================================================
+   9. Pied de page
+   ========================================================================== */
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--bordure);
+  color: var(--texte-secondaire);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   10. Responsive
+   ========================================================================== */
+@media (max-width: 680px) {
+  .header-contenu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    gap: 0.75rem 1.25rem;
+  }
+
+  .hero {
+    padding: 2rem 0 1.5rem;
+  }
+}

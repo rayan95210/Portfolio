@@ -4,196 +4,206 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio - Habtiche Rayan</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-  <a class="logo" href="#accueil">Rayan H.</a>
-  <nav aria-label="Navigation principale">
-    <ul>
-      <li><a href="#parcours">Parcours</a></li>
-      <li><a href="#realisations">Réalisations</a></li>
-      <li><a href="#veille">Veille</a></li>
-      <li><a href="#tableau">Tableau de synthèse</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-</header>
-
-<main>
-
-  <section id="accueil" class="hero">
-  <div class="hero-texte">
-    <h1>Habtiche <span class="nom-bleu">Rayan</span></h1>
-    <p>Étudiant en BTS SIO option SLAM, en deuxième année.</p>
-  </div>
-</section>
-
-  <section id="parcours">
-    <h2>Parcours</h2>
-    <p>J’ai obtenu un baccalauréat professionnel RPIP (Réalisation de Produits Imprimés et Plurimédia), option Productions Graphiques, avec la mention Bien. Par la suite, je me suis orienté vers l’informatique en intégrant un BTS SIO (Services Informatiques aux Organisations), option SLAM. Je suis actuellement en deuxième année de cette formation, qui me permet de développer mes compétences dans le domaine de l’informatique et du développement.</p>
-  </section>
-
-  <section id="realisations">
-    <h2>Réalisations</h2>
-
-  <div class="grille">
-    <article class="miniature">
-      <a href="realisation-rh.html">
-        <img src="image/application.png" alt="">
-        <h3>Maquette d'une application interne RH (Power Apps)</h3>
-        <p>Stage de première année · 18/05/2026 au 04/06/2026</p>
-      </a>
-    </article>
-
-    <article class="miniature">
-      <a href="realisation-pk.html">
-        <img src="image/pokedex.png" alt="Image du pokedex">
-        <h3>Création d'un pokedex</h3>
-        <p>Deuxième année · 30/09/2026 au 04/11/2026</p>
-      </a>
-    </article>
-
-    <article class="miniature">
-      <a href="realisation-AP8.html">
-        <img src="image/mermaid-diagram-2026-11-21-173032.png" alt="Image arbre heuristique">
-        <h3>AP8</h3>
-        <p>Deuxième année · 30/09/2026 au 23/11/2026</p>
-      </a>
-    </article>
-
-  </div>
-</section>
-
-  <section id="veille">
-  <h2>Veille technologique</h2>
-  <p>L'Intelligence Artificielle dans le développement web & logiciel</p>
-
-  <details class="fiche">
-    <summary>Méthodologie & Outils</summary>
-    <h2>Contexte et Objectifs</h2>
-      <p>Dans le cadre du BTS SIO option SLAM, la veille technologique nécessite la mise en place d'une démarche d'information continue et automatisée. L'objectif est de suivre l'évolution rapide de l'Intelligence Artificielle appliquée au développement logiciel sans subir de surcharge informationnelle (infobésité).</p>
-
-      <h2>Stratégie de collecte et Automatisation</h2>
-      <p>Pour garantir une veille efficace, j'ai combiné plusieurs canaux de collecte :</p>
-      <ul>
-        <li><strong>Agrégation par flux RSS (Feedly / Inoreader) :</strong> Centralisation des flux d'actualités provenant de sites spécialisés (Developpez.com, Journal du Net, blogs d'ingénierie).</li>
-        <li><strong>Extensions orientées développeur (Daily.dev) :</strong> Découverte quotidienne d'articles tech et de retours d'expérience dès l'ouverture d'un nouvel onglet de navigateur.</li>
-        <li><strong>Veille communautaire & Open Source :</strong> Suivi des tendances sur GitHub Trending, Hacker News et sous-forums Reddit dédiés (r/programming, r/webdev).</li>
-        <li><strong>Alertes ciblées :</strong> Utilisation de Google Alerts sur des mots-clés spécifiques ("AI code generator", "LLM security vulnerabilities").</li>
-      </ul>
-
-      <h2>Traitement et Exploitation de l'Information</h2>
-      <p>La collecte d'informations suit un processus rigoureux en 3 étapes :</p>
-      <ul>
-        <li><strong>Identification et sélection :</strong> Filtrage des informations pertinentes parmi les flux collectés.</li>
-        <li><strong>Analyse et synthèse :</strong> Extraction des éléments clés et mise en perspective des tendances identifiées.</li>
-        <li><strong>Archivage & Synthèse :</strong> Stockage des liens essentiels et rédaction de notes synthétiques pour préparer le dossier de synthèse.</li>
-      </ul>
-  </details>
-
-  <details class="fiche">
-    <summary>Assistants IA & Évolution de la Productivité</summary>
-    <h2>Contexte et Objectifs</h2>
-      <h2>État des lieux et Outils Émergents</h2>
-      <p>L'intégration de l'intelligence artificielle générative dans le quotidien des développeurs s'est accélérée avec l'apparition d'assistants intelligents directement intégrés aux IDE (VS Code, JetBrains) ou d'éditeurs entièrement dédiés :</p>
-      <ul>
-        <li><strong>GitHub Copilot & Amazon Q :</strong> Autocomplétion contextuelle basée sur l'analyse de grands volumes de code Open Source.</li>
-        <li><strong>Cursor & Windsurf :</strong> Environnements de développement repensés pour dialoguer directement avec l'ensemble du projet (modification multi-fichiers, refactoring assisté).</li>
-      </ul>
-
-      <h2>Cas d'Usage concrets dans le Développement Web & Logiciel</h2>
-      <ul>
-        <li><strong>Génération de code répétitif (Boilerplate code) :</strong> Réduction du temps passé à écrire des structures de base (modèles, contrôleurs, requêtes SQL simples).</li>
-        <li><strong>Assistance au débogage :</strong> Explication rapide des piles d'erreurs (stack traces) et proposition de correctifs ciblés.</li>
-        <li><strong>Prototypage rapide :</strong> Transformation de descriptions en langage naturel en composants UI ou en fonctions fonctionnelles.</li>
-      </ul>
-
-      <h2>Impact sur le Métier de Développeur</h2>
-      <p>L'utilisation de ces assistants déplace le centre d'effort du développeur : la phase de saisie de code brut diminue au profit de la conception logique, du choix d'architecture et de la formulation de requêtes précises (prompt engineering).</p>
-  </details>
-
-  <details class="fiche">
-    <summary>Sécurité et Qualité du Code généré par IA</summary>
-    <h2>Vulnérabilités et Risques Identifiés</h2>
-      <p>Bien que l'IA accélère la production de code, elle introduit de nouveaux défis majeurs pour les techniciens et ingénieurs :</p>
-
-      <h2>Ce que j'ai réalisé</h2>
-      <ul>
-        <li><strong>Failles de sécurité :</strong> Les modèles de langage peuvent suggérer du code obsolète ou comportant des vulnérabilités connues (ex: failles XSS, injections SQL, mauvaise gestion des secrets/clés API).</li>
-        <li><strong>Hallucinations de packages :</strong> Risque de suggestion de dépendances ou de bibliothèques inexistantes, ouvrant la porte à des attaques par détournement de noms (typosquatting / dependency confusion).</li>
-        <li><strong>Propriété intellectuelle & Fuite de données :</strong> Risque de fuite de données sensibles si du code propriétaire est envoyé vers des API tierces sans gouvernance d'entreprise.</li> 
-      </ul>
-
-      <h2>Bonnes Pratiques et Contrôle Humain</h2>
-      <p>Pour maintenir un niveau de qualité optimal, l'IA ne doit jamais remplacer la rigueur méthodologique :</p>
-      <ul>
-        <li><strong>Revue de code humaine</strong> : Chaque suggestion d'IA doit être validée par un développeur expérimenté.</li>
-        <li><strong>Tests unitaires et d'intégration</strong> : Automatiser les tests pour détecter les régressions et vulnérabilités introduites par le code généré.</li>
-        <li><strong>Maintien des compétences fondamentales</strong> : Garder une compréhension profonde des algorithmes et des structures de données pour ne pas subir une perte de maîtrise technique.</li>
-      </ul>
-
-      <h2>Conclusion & Perspective BTS SIO</h2>
-      <p>L'IA est un outil d'assistance puissant, mais la responsabilité finale de la stabilité, de la maintenabilité et de la sécurité du logiciel repose exclusivement sur l'expertise humaine du développeur.</p>
-     
-  </details>
-</section>
-  
-<section id="tableau" class="synthese-section">
-    <h2>Tableau de synthèse</h2>
-    <p>Retrouvez l'ensemble de mes compétences et réalisations couvertes durant mes deux années de BTS SIO SLAM :</p>
-
-    <div class="download-container">
-        <a href="Tableau de synthese_2026 E5 HABTICHE RAYAN.pdf" download target="_blank" class="btn-download">
-            <i class="fa-solid fa-file-pdf"></i> Télécharger le Tableau de Synthèse (PDF)
-        </a>
+  <header class="site-header">
+    <div class="header-contenu">
+      <a class="logo" href="#accueil">Rayan H.</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#veille">Veille</a></li>
+          <li><a href="#tableau">Tableau de synthèse</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-</section>
-  </section>
+  </header>
 
-  <section id="contact" class="contact-section">
-    <h2>Contact</h2>
-    <p class="contact-intro">N'hésitez pas à me contacter ou à consulter mes différents réseaux professionnels :</p>
+  <main>
+    <section id="accueil" class="hero">
+      <div class="hero-texte">
+        <h1>Habtiche <span class="nom-bleu">Rayan</span></h1>
+        <p>Étudiant en BTS SIO option SLAM, en deuxième année.</p>
+      </div>
+    </section>
 
-    <div class="contact-grid">
-        
+    <section id="parcours" class="section">
+      <h2>Parcours</h2>
+      <div class="carte">
+        <p>J’ai obtenu un baccalauréat professionnel RPIP (Réalisation de Produits Imprimés et Plurimédia), option Productions Graphiques, avec la mention Bien. Par la suite, je me suis orienté vers l’informatique en intégrant un BTS SIO (Services Informatiques aux Organisations), option SLAM. Je suis actuellement en deuxième année de cette formation, qui me permet de développer mes compétences dans le domaine de l’informatique et du développement.</p>
+      </div>
+    </section>
+
+    <section id="realisations" class="section">
+      <h2>Réalisations</h2>
+
+      <div class="grille">
+        <article class="miniature">
+          <a href="realisations/realisation-rh.html">
+            <img src="image/application.png" alt="Maquette d'une application interne RH">
+            <div class="miniature-contenu">
+              <h3>Maquette d'une application interne RH (Power Apps)</h3>
+              <p>Stage de première année · 18/05/2026 au 04/06/2026</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="miniature">
+          <a href="realisations/realisation-pk.html">
+            <img src="image/pokedex.png" alt="Image du pokedex">
+            <div class="miniature-contenu">
+              <h3>Création d'un pokedex</h3>
+              <p>Deuxième année · 30/09/2026 au 04/11/2026</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="miniature">
+          <a href="realisations/realisation-AP8.html">
+            <img src="image/mermaid-diagram-2026-11-21-173032.png" alt="Image arbre heuristique">
+            <div class="miniature-contenu">
+              <h3>AP8</h3>
+              <p>Deuxième année · 30/09/2026 au 23/11/2026</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="veille" class="section">
+      <h2>Veille technologique</h2>
+      <p class="section-intro">L'Intelligence Artificielle dans le développement web &amp; logiciel</p>
+
+      <details class="fiche">
+        <summary>Méthodologie &amp; Outils</summary>
+        <div class="fiche-contenu">
+          <h3>Contexte et Objectifs</h3>
+          <p>Dans le cadre du BTS SIO option SLAM, la veille technologique nécessite la mise en place d'une démarche d'information continue et automatisée. L'objectif est de suivre l'évolution rapide de l'Intelligence Artificielle appliquée au développement logiciel sans subir de surcharge informationnelle (infobésité).</p>
+
+          <h3>Stratégie de collecte et Automatisation</h3>
+          <p>Pour garantir une veille efficace, j'ai combiné plusieurs canaux de collecte :</p>
+          <ul>
+            <li><strong>Agrégation par flux RSS (Feedly / Inoreader) :</strong> Centralisation des flux d'actualités provenant de sites spécialisés (Developpez.com, Journal du Net, blogs d'ingénierie).</li>
+            <li><strong>Extensions orientées développeur (Daily.dev) :</strong> Découverte quotidienne d'articles tech et de retours d'expérience dès l'ouverture d'un nouvel onglet de navigateur.</li>
+            <li><strong>Veille communautaire &amp; Open Source :</strong> Suivi des tendances sur GitHub Trending, Hacker News et sous-forums Reddit dédiés (r/programming, r/webdev).</li>
+            <li><strong>Alertes ciblées :</strong> Utilisation de Google Alerts sur des mots-clés spécifiques ("AI code generator", "LLM security vulnerabilities").</li>
+          </ul>
+
+          <h3>Traitement et Exploitation de l'Information</h3>
+          <p>La collecte d'informations suit un processus rigoureux en 3 étapes :</p>
+          <ul>
+            <li><strong>Identification et sélection :</strong> Filtrage des informations pertinentes parmi les flux collectés.</li>
+            <li><strong>Analyse et synthèse :</strong> Extraction des éléments clés et mise en perspective des tendances identifiées.</li>
+            <li><strong>Archivage &amp; Synthèse :</strong> Stockage des liens essentiels et rédaction de notes synthétiques pour préparer le dossier de synthèse.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="fiche">
+        <summary>Assistants IA &amp; Évolution de la Productivité</summary>
+        <div class="fiche-contenu">
+          <h3>Contexte et Objectifs</h3>
+          <h3>État des lieux et Outils Émergents</h3>
+          <p>L'intégration de l'intelligence artificielle générative dans le quotidien des développeurs s'est accélérée avec l'apparition d'assistants intelligents directement intégrés aux IDE (VS Code, JetBrains) ou d'éditeurs entièrement dédiés :</p>
+          <ul>
+            <li><strong>GitHub Copilot &amp; Amazon Q :</strong> Autocomplétion contextuelle basée sur l'analyse de grands volumes de code Open Source.</li>
+            <li><strong>Cursor &amp; Windsurf :</strong> Environnements de développement repensés pour dialoguer directement avec l'ensemble du projet (modification multi-fichiers, refactoring assisté).</li>
+          </ul>
+
+          <h3>Cas d'Usage concrets dans le Développement Web &amp; Logiciel</h3>
+          <ul>
+            <li><strong>Génération de code répétitif (Boilerplate code) :</strong> Réduction du temps passé à écrire des structures de base (modèles, contrôleurs, requêtes SQL simples).</li>
+            <li><strong>Assistance au débogage :</strong> Explication rapide des piles d'erreurs (stack traces) et proposition de correctifs ciblés.</li>
+            <li><strong>Prototypage rapide :</strong> Transformation de descriptions en langage naturel en composants UI ou en fonctions fonctionnelles.</li>
+          </ul>
+
+          <h3>Impact sur le Métier de Développeur</h3>
+          <p>L'utilisation de ces assistants déplace le centre d'effort du développeur : la phase de saisie de code brut diminue au profit de la conception logique, du choix d'architecture et de la formulation de requêtes précises (prompt engineering).</p>
+        </div>
+      </details>
+
+      <details class="fiche">
+        <summary>Sécurité et Qualité du Code généré par IA</summary>
+        <div class="fiche-contenu">
+          <h3>Vulnérabilités et Risques Identifiés</h3>
+          <p>Bien que l'IA accélère la production de code, elle introduit de nouveaux défis majeurs pour les techniciens et ingénieurs :</p>
+
+          <h3>Ce que j'ai réalisé</h3>
+          <ul>
+            <li><strong>Failles de sécurité :</strong> Les modèles de langage peuvent suggérer du code obsolète ou comportant des vulnérabilités connues (ex: failles XSS, injections SQL, mauvaise gestion des secrets/clés API).</li>
+            <li><strong>Hallucinations de packages :</strong> Risque de suggestion de dépendances ou de bibliothèques inexistantes, ouvrant la porte à des attaques par détournement de noms (typosquatting / dependency confusion).</li>
+            <li><strong>Propriété intellectuelle &amp; Fuite de données :</strong> Risque de fuite de données sensibles si du code propriétaire est envoyé vers des API tierces sans gouvernance d'entreprise.</li>
+          </ul>
+
+          <h3>Bonnes Pratiques et Contrôle Humain</h3>
+          <p>Pour maintenir un niveau de qualité optimal, l'IA ne doit jamais remplacer la rigueur méthodologique :</p>
+          <ul>
+            <li><strong>Revue de code humaine</strong> : Chaque suggestion d'IA doit être validée par un développeur expérimenté.</li>
+            <li><strong>Tests unitaires et d'intégration</strong> : Automatiser les tests pour détecter les régressions et vulnérabilités introduites par le code généré.</li>
+            <li><strong>Maintien des compétences fondamentales</strong> : Garder une compréhension profonde des algorithmes et des structures de données pour ne pas subir une perte de maîtrise technique.</li>
+          </ul>
+
+          <h3>Conclusion &amp; Perspective BTS SIO</h3>
+          <p>L'IA est un outil d'assistance puissant, mais la responsabilité finale de la stabilité, de la maintenabilité et de la sécurité du logiciel repose exclusivement sur l'expertise humaine du développeur.</p>
+        </div>
+      </details>
+    </section>
+
+    <section id="tableau" class="section synthese-section">
+      <h2>Tableau de synthèse</h2>
+      <p>Retrouvez l'ensemble de mes compétences et réalisations couvertes durant mes deux années de BTS SIO SLAM :</p>
+
+      <div class="download-container">
+        <a href="docs/Tableau de synthese_2026 E5 HABTICHE RAYAN.pdf" download target="_blank" rel="noopener noreferrer" class="btn-download">
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Télécharger le Tableau de Synthèse (PDF)
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <h2>Contact</h2>
+      <p class="contact-intro">N'hésitez pas à me contacter ou à consulter mes différents réseaux professionnels :</p>
+
+      <div class="contact-grid">
         <a href="https://www.linkedin.com/in/rayan-habtiche-365276209/" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="contact-icon">
-                <i class="fa-brands fa-linkedin"></i>
-            </div>
-            <div class="contact-info">
-                <h3>LinkedIn</h3>
-                <p>Voir mon profil</p>
-            </div>
+          <div class="contact-icon">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+          </div>
+          <div class="contact-info">
+            <h3>LinkedIn</h3>
+            <p>Voir mon profil</p>
+          </div>
         </a>
 
-        
         <a href="https://github.com/rayan95210" target="_blank" rel="noopener noreferrer" class="contact-card">
-            <div class="contact-icon">
-                <i class="fa-brands fa-github"></i>
-            </div>
-            <div class="contact-info">
-                <h3>GitHub</h3>
-                <p>Consulter mes projets</p>
-            </div>
+          <div class="contact-icon">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </div>
+          <div class="contact-info">
+            <h3>GitHub</h3>
+            <p>Consulter mes projets</p>
+          </div>
         </a>
 
-        
-        <a href="CV RAYAN HABTICHE 2026.pdf" download target="_blank" class="contact-card cv-card">
-            <div class="contact-icon">
-                <i class="fa-solid fa-file-pdf"></i>
-            </div>
-            <div class="contact-info">
-                <h3>Mon CV</h3>
-                <p>Télécharger au format PDF</p>
-            </div>
+        <a href="docs/CV RAYAN HABTICHE 2026.pdf" download target="_blank" rel="noopener noreferrer" class="contact-card cv-card">
+          <div class="contact-icon">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          </div>
+          <div class="contact-info">
+            <h3>Mon CV</h3>
+            <p>Télécharger au format PDF</p>
+          </div>
         </a>
-    </div>
-</section>
-</main>
+      </div>
+    </section>
+  </main>
 
-<footer>
-  <p>BTS SIO SLAM, session 2027</p>
-</footer>
+  <footer class="site-footer">
+    <p>BTS SIO SLAM, session 2027</p>
+  </footer>
 </body>
 </html>
