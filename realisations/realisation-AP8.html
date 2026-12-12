@@ -30,7 +30,14 @@
       <h1>Gestion du personnel des ligues — M2L</h1>
       <p class="periode">30/09/2026 au 23/11/2026 · Deuxième année</p>
 
-      <p>Projet réalisé dans le cadre de l'AP « Personnel Iteration 1,2,3 » (BTS SIO). Il s'agit d'une application Java en ligne de commande, qui gère les employés des ligues de la M2L.</p>
+      <h2>Contexte</h2>
+
+      <p>La Maison des Ligues de Lorraine (M2L) s'appuyait sur un outil interne en ligne de commande pour recenser les employés rattachés à ses différentes ligues sportives. Cette première version présentait toutefois deux limites majeures : elle fonctionnait uniquement en mode mono-utilisateur et ne disposait d'aucune persistance relationnelle centralisée.   L'objectif de la mission était de faire évoluer cet existant vers une solution multi-utilisateurs connectée à une base de données, tout en préservant strictement son architecture 3-tiers et en implémentant une gestion fine des droits d'accès selon trois profils :</p>
+      <ul>
+        <li><strong>Simple employé de ligue :</strong> accès en lecture seule permettant de consulter l'annuaire interne sans droit de modification.</li>
+        <li><strong>Administrateur de ligue (un par ligue) :</strong> droits d'écriture restreints à la gestion des employés de sa propre ligue via une interface bureau.</li>
+        <li><strong>Super-administrateur :</strong> : a tous les droits sur l'application, droits d'écriture globaux sur l'ensemble du personnel et gestion des comptes administrateurs des ligues depuis l'interface en ligne de commande.</li>
+      </ul>
 
       <h2>Ressources fournies</h2>
       <p>Le sujet demandait de faire évoluer une application existante en conservant son architecture 3-tiers (présentation, métier, persistance). Les ressources fournies étaient :</p>
