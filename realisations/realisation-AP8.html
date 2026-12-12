@@ -88,28 +88,48 @@
         <li><strong>Changement d'administrateur d'une ligue :</strong> Ajout d'une option dans le terminal permettant de modifier l'administrateur d'une ligue, tout en mettant à jour l'arbre heuristique à chaque évolution.</li>
       </ul>
 
+      <h2>Tests unitaires</h2>
+      <p>Pour être sûrs que nos ajouts n'avaient rien cassé dans le code existant, nous avons écrit et complété des tests unitaires avec JUnit :</p>
+      <ul>
+        <li><strong>Tests sur les dates :</strong> Vérification que les dates d'arrivée et de départ sont cohérentes, et que les exceptions sont bien déclenchées en cas d'erreur.</li>
+        <li><strong>Tests sur les setters :</strong> Vérification que les méthodes setNom, setPrenom, setDateArrivee et setDateDepart fonctionnent correctement.</li>
+        <li><strong>Tests sur la suppression :</strong> Vérification que la suppression d'un employé fonctionne correctement et que l'employé est bien retiré de la liste des employés.</li>
+      </ul>
+
+
       <h2>Captures de l'application</h2>
+
       <div class="preuves-galerie">
         <figure>
           <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Menu principal">
             <img src="../image/Menu principal.PNG" alt="Menu principal">
           </button>
         </figure>
+
         <figure>
           <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Menu ligue">
             <img src="../image/Menu gerer les ligues.PNG" alt="Menu ligue">
           </button>
         </figure>
+
         <figure>
           <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Menu employé">
             <img src="../image/Changer admin.PNG" alt="Menu employé">
           </button>
         </figure>
+
         <figure>
           <button type="button" class="preuve-btn" aria-label="Agrandir l'image : Diagramme Mermaid">
             <img src="../image/mermaid-diagram-2026-11-21-173032.png" alt="Diagramme Mermaid">
           </button>
         </figure>
+
+        <figure>
+          <button type="button" class="preuve-btn" aria-label="Agrandir l'image : des tests unitaires">
+            <img src="../image/Capture Test unitaire.PNG" alt="Tests unitaires">
+          </button>
+        </figure>
+        
       </div>
 
       <h2>Code source et documentation</h2>
