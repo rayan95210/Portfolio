@@ -534,6 +534,76 @@ figcaption {
   padding-left: 1.25rem;
 }
 
+.veille-articles {
+  margin-top: 2.5rem;
+}
+
+.veille-articles h3 {
+  color: #3b82f6;
+  margin-bottom: 1.2rem;
+}
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+}
+
+.article-card {
+  background-color: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 1.25rem;
+  transition: transform 0.3s ease-in-out, border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.article-card:hover,
+.article-card:focus-within {
+  border-color: var(--bleu);
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.5);
+}
+
+.article-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #60a5fa;
+  background-color: rgba(59, 130, 246, 0.15);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+.article-card h4 {
+  margin: 0.3rem 0;
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+.article-card h4 a {
+  color: #f9fafb;
+  text-decoration: none;
+}
+
+.article-card h4 a:hover {
+  color: #60a5fa;
+  text-decoration: underline;
+}
+
+.article-meta {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  margin-bottom: 0.8rem;
+}
+
+.article-summary {
+  font-size: 0.92rem;
+  color: #d1d5db;
+  line-height: 1.55;
+  margin: 0;
+}
+
 /* ==========================================================================
    8. Tableau de synthèse
    ========================================================================== */
