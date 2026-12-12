@@ -60,6 +60,13 @@
       </ul>
 
       <h2>Modèle conceptuel de données</h2>
+
+      <p>Avant de modifier le code, nous avons commencé par analyser le fonctionnement de l'application existante et préparer la structure des données :</p>
+        <li><strong>Mise en place du travail d'équipe :</strong> Création d'un fork commun sur GitHub pour centraliser notre code et suivre l'avancement avec nos commits.</li>
+        <li><strong>Exploration de l'existant :</strong> Lancement de l'application (après avoir retrouvé le mot de passe root) pour cartographier chaque menu et option sous forme d'arbre heuristique.</li>
+        <li><strong>Modélisation (MCD) et SQL :</strong> À partir des données affichées dans la console et des classes de la couche métier, nous avons conçu le Modèle Conceptuel de Données (MCD), puis généré le script SQL (fichier.sql) pour créer les tables correspondantes.</li>
+      </ul>
+
       <p>Deux entités, <strong>LIGUE</strong> et <strong>EMPLOYE</strong>, reliées par deux associations :</p>
       <ul>
         <li><strong>CONTIENT</strong> : une ligue regroupe 0 à n employés, et un employé appartient à 0 ou 1 ligue (0 pour le super-administrateur).</li>
@@ -72,6 +79,13 @@
           <img src="../image/mcd-dates.png" alt="MCD">
         </button>
       </figure>
+
+      <p>Une fois la base modélisée, nous avons fait évoluer la couche métier et le dialogue en ligne de commande étape par étape :</p>
+      <ul>
+        <li><strong>Gestion des dates d'arrivée et de départ :</strong> Ajout des attributs dateArrivee et dateDepart (avec le type LocalDate en Java) dans le MCD, la couche métier et la saisie en ligne de commande. Nous avons aussi géré les erreurs en déclenchant des exceptions si les dates saisies sont incohérentes (par exemple une date de départ avant la date d'arrivée).</li>
+        <li><strong>Sélection d'un employé dans le menu :</strong> Modification du parcours en ligne de commande pour devoir d'abord sélectionner un employé avant de choisir si on veut le modifier ou le supprimer.</li>
+        <li><strong>Changement d'administrateur d'une ligue :</strong> Ajout d'une option dans le terminal permettant de modifier l'administrateur d'une ligue, tout en mettant à jour l'arbre heuristique à chaque évolution.</li>
+      </ul>
 
       <h2>Captures de l'application</h2>
       <div class="preuves-galerie">
@@ -115,6 +129,16 @@
       <p id="lightbox-caption" class="lightbox-legende"></p>
     </div>
   </dialog>
+
+<h2>Ce que ce projet m'a apporté</h2>
+<p> Ce projet m'a permis de mettre en pratique plusieurs compétences clés du BTS SIO SLAM : </p>
+<ul>
+  <li>Programmation en Java</li>
+  <li>Gestion de projets</li>
+  <li>Utilisation d'outils de développement</li>
+  <li>Utiliser Git et GitHub en équipe (gestion d'un fork, commits réguliers).</li>
+  <li>Conception logicielle</li>
+</ul>
 
   <footer class="site-footer">
     <p>BTS SIO SLAM, session 2027</p>
